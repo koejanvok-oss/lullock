@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lullock — a bedtime puzzle: turn the ring of moon phases, settle each one in its turn, and let the night dim to a breathing cue.">
+<title>Lullock — the bedtime puzzle that dims you to sleep</title>
+<link rel="stylesheet" href="css/lullock.css">
+</head>
+<body>
+<noscript><p style="text-align:center;padding:2rem">Lullock needs JavaScript to play — it runs entirely in your browser, with nothing to install.</p></noscript>
+<main class="lullock-stage">
+  <canvas id="sky" width="1280" height="800" aria-label="Lullock puzzle: turn the ring of moon phases and settle each one in turn"></canvas>
+  <button id="sound-toggle" type="button" aria-pressed="true">sound: on</button>
+  <p class="lullock-foot">Turn the ring, settle each moon in its turn, and let the night dim. Arrow keys or drag to turn &middot; Enter, Space or a click on the moon to settle &middot; no score, no timer, nothing to win.</p>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
